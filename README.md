@@ -1,126 +1,51 @@
-<h1 align="center">Fundamentos de Programación en Python 🐍</h1>
+# Fundamentos de Programación en Python
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AugustoAH&label=Vistas%20del%20Repo&color=red&style=flat-square" alt="Vistas" />
-</p>
+Material de clase para aprender Python desde cero: apuntes, ejemplos, ejercicios, talleres y pequeños proyectos. Está pensado para estudiantes que empiezan a programar y para quien quiera repasar las bases.
 
-<h4 align="center">
-	¡Bienvenido a mi repositorio de aprendizaje! Aquí documento mi progreso, ejercicios y apuntes. <br>El objetivo es organizar el material de clase y practicar la lógica de programación.
-</h4>
+## Cómo empezar
 
-<p align="center">
-  <a href="https://x.com/Augusto_A_H" target="blank">
-    <img src="https://img.shields.io/twitter/follow/Augusto_A_H?logo=x&style=for-the-badge&color=black" alt="Augusto_A_H" />
-  </a>
-</p>
+Necesitas Python 3 y un editor; en clase usamos Visual Studio Code.
 
----
-
-### 📂 Estructura del Repositorio
-
-<table align="center">
-  <tr>
-    <td>
-      <p>Organizado por categorías para una navegación fluida:</p>
-      <ul>
-        <li>📚 <b><a href="./1.ApuntesClase">ApuntesClase</a></b>: Teoría y conceptos clave.</li>
-        <li>ℹ️ <b><a href="./2.Informacion">Información</a></b>: Guías y recursos adicionales.</li>
-        <li>📖 <b><a href="./3.Temas">Temas</a></b>: Explicación detallada por tema.</li>
-        <li>💻 <b><a href="./4.Ejercicios">Ejercicios</a></b>: Refuerzo de lógica.</li>
-        <li>🧪 <b><a href="./5.TestPython">TestPython</a></b>: Evaluaciones de código.</li>
-        <li>🛠️ <b><a href="./6.Talleres">Talleres</a></b>: Proyectos y retos extensos.</li>
-        <li>🎮 <b><a href="./7.JuegosPython">JuegosPython</a></b>: Lógica recreativa.</li>
-      </ul>
-		<br>
-    </td>
-    <td>
-      <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" alt="Python GIF">
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛠️ Stack Tecnológico
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitKraken-179287?style=flat-square&logo=gitkraken&logoColor=white" />
-</p>
-
----
-
-## 📊 Estadísticas del Proyecto
-
-| Categoría | Estado | Descripción |
-| :--- | :---: | :--- |
-| **Nivel de Progreso** | 🟢 85% | Fundamentos, Estructuras y Lógica |
-| **Dificultad** | 🟡 Media | Algoritmos de control y gestión de datos |
-| **Total Carpetas** | 📁 7 | Organización modular del aprendizaje |
-| **Enfoque** | 💻 Práctico | 100% código ejecutable y documentado |
-
----
-
-* **Lenguaje:** Python 3.x para todo el desarrollo.
-* **Editor:** Visual Studio Code (recomendado).
-
----
-
-## 🚀 Sobre este proyecto
-Este repositorio es mi bitácora de aprendizaje en el mundo de Python. Aquí no solo guardo código, sino que construyo soluciones lógicas a problemas reales.
-
-
-### 📁 Organización del Código
-| Módulo | Descripción | Progreso |
-| :--- | :--- | :--- |
-| 🐍 **Fundamentos** | Variables, tipos y estructuras. | `██████████ 100%` |
-| 📊 **Algoritmos** | Lógica de evaluación y cálculos. | `████████░░ 80%` |
-| 🎮 **Proyectos** | Pequeños juegos y simulaciones. | `██████░░░░ 60%` |
-
----
-
-## 📈 Roadmap de Aprendizaje
-- [x] Variables y Tipos de Datos
-- [x] Estructuras de Control (If, While, For)
-- [ ] Listas y Diccionarios Avanzados
-- [ ] Programación Orientada a Objetos (POO)
-
----
-## ⚡ Estadísticas de GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AugustoAH&show_icons=true&theme=tokyonight&count_private=true" alt="Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AugustoAH&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" height="170" />
-</p>
-<br>
-<p align="center">
-  <i>"El código es poesía en movimiento."</i>
-</p>
-<br><br>
-<div align="center">
-  <h3>
-    <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30">
-    ¡Conectemos! 🤝
-  </h3>
-
-  <a href="https://www.linkedin.com/in/eaandradeh/" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/linkedin.png" />
-  </a>
-  <a href="https://github.com/AugustoAH" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/github.png" />
-  </a>
-  <a href="https://www.instagram.com/e_augustoah/" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" />
-  </a>
-  <a href="mailto:edgaraah126@gmail.com" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/gmail--v1.png" />
-  </a>
-  <br>
-  <img src="https://raw.githubusercontent.com/Trilokia/Trilokia/master/get_badges.gif" width="50%">
-</div>
-
----
-
-### 🚀 Instalación Local
 ```bash
-git clone [https://github.com/AugustoAH/FundamentosProgramacion.git](https://github.com/AugustoAH/FundamentosProgramacion.git)
+git clone https://github.com/AugustoAH/FundamentosProgramacion.git
+cd FundamentosProgramacion
+python3 -m venv .venv
+source .venv/bin/activate        # En Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python "3.Temas/1_Condicional.py"
+```
+
+Las librerías de `requirements.txt` solo hacen falta para los módulos de archivos, Excel y análisis de datos.
+
+## Ruta de aprendizaje
+
+Sigue este orden: lee el apunte, ejecuta el ejemplo y resuelve el ejercicio.
+
+| # | Tema | Apunte | Ejemplo | Ejercicio |
+| --- | --- | --- | --- | --- |
+| 1 | Tipos de datos y operadores | [Tipos](2.Informacion/TiposDatosyEstructura.txt) · [Operadores](2.Informacion/OperandosOperadores.txt) | | [Practicar](4.Ejercicios/EjercicioOperadores.py) |
+| 2 | Cadenas de texto | [Leer](2.Informacion/CadenaCaracteres.txt) | | [Practicar](4.Ejercicios/EjercicioIterarCadena.py) |
+| 3 | Condicionales | [Leer](2.Informacion/EstructuraCondicional.txt) | [Ver](3.Temas/1_Condicional.py) | [Practicar](4.Ejercicios/EjercicioCondicional.py) |
+| 4 | Bucles | [Leer](2.Informacion/EstructuraIterativa.txt) | [Ver](3.Temas/2_Bucle.py) | [For](4.Ejercicios/EjercicioFor.py) · [While](4.Ejercicios/EjercicioWhile.py) |
+| 5 | Listas | [Leer](2.Informacion/EstructuraDatosListas.txt) | [Ver](3.Temas/3_Lista.py) | [Practicar](4.Ejercicios/EjercicioLista.py) |
+| 6 | Tuplas | [Leer](2.Informacion/EstructuraDatosTupla.txt) | [Ver](3.Temas/4_Tupla.py) | [Practicar](4.Ejercicios/EjercicioTupla.py) |
+| 7 | Conjuntos | [Leer](2.Informacion/EstructuraDatosConjunto.txt) | [Ver](3.Temas/5_Conjuntos.py) | [Practicar](4.Ejercicios/EjercicioConjunto.py) |
+| 8 | Diccionarios | [Leer](2.Informacion/EstructuraDatosDiccionario.txt) | [Ver](3.Temas/6_Diccionario.py) | [Practicar](4.Ejercicios/EjercicioDiccionario.py) |
+| 9 | Funciones | [Leer](2.Informacion/CrearFunciones.txt) · [Lambda](2.Informacion/FuncionesLambda.txt) | [Ver](3.Temas/7_funciones.py) | [Practicar](4.Ejercicios/EjercicioFunciones.py) |
+| 10 | Programación orientada a objetos | [Leer](5.TestPython/Tema5_OrganizacionPOO.txt) | | [Clases](4.Ejercicios/Ejercicio%20creaci%C3%B3n%20de%20clase%20y%20objeto.py) · [Herencia](4.Ejercicios/Ejercicio%20de%20herencia.py) |
+
+## Aplica lo aprendido
+
+- **[Juegos](7.JuegosPython):** piedra, papel o tijera, Sokoban, torres de Hanói y ping pong
+- **[Archivos](8.Ficheros):** un programa con menú para crear, leer, modificar y eliminar ficheros
+- **[Excel](9.Excel):** lectura y creación de hojas de cálculo con openpyxl
+- **Datos:** [análisis con NumPy y pandas](4.Ejercicios/Trabajo%203%20An%C3%A1lisis%20de%20datos.py) y [visualización con Matplotlib y Seaborn](4.Ejercicios/Trabajo%204%20Visualizacion%20de%20datos.py)
+- **[Talleres](6.Talleres)** y **[material de evaluación](5.TestPython)**
+
+## ¿Encontraste un error?
+
+Abre un [issue](https://github.com/AugustoAH/FundamentosProgramacion/issues) e indica el archivo, lo que esperabas y lo que ocurrió. Reportar bien un problema también es parte de aprender a programar.
+
+---
+
+Preparado por [Edgar Augusto Andrade Higuera](https://github.com/AugustoAH), docente universitario.
